@@ -32,10 +32,11 @@ a { color: var(--link); text-underline-offset: .2em; }
 <header>
   <img src="icone.png" alt="" width="72" height="72">
   <h1>Publicador Tadeu</h1>
-  <p>Aplicativo de uso próprio. Só Tadeu Fagundes usa, para publicar nas suas próprias Páginas e perfis do Facebook, do Instagram e do Threads.</p>
-  <p class="data">Atualizado em 29 de dezembro de 2026.</p>
+  <p>Aplicativo de uso próprio. Só Tadeu Fagundes usa, para publicar nas suas próprias Páginas, perfis e canais do Facebook, do Instagram, do Threads e do YouTube.</p>
+  <p class="data">Atualizado em 1º de janeiro de 2027.</p>
   <nav aria-label="Nesta página">
     <a href="#privacidade">Privacidade</a>
+    <a href="#youtube">YouTube</a>
     <a href="#exclusao">Exclusão de dados</a>
     <a href="#termos">Termos de uso</a>
   </nav>
@@ -47,25 +48,35 @@ a { color: var(--link); text-underline-offset: .2em; }
 
   <h3>Quais dados</h3>
   <ul>
-    <li>Nome, número e @ das Páginas e dos perfis que o dono autorizou.</li>
-    <li>Os códigos de acesso que a Meta emite nessa autorização.</li>
+    <li>Nome, número e @ das Páginas, dos perfis e dos canais que o dono autorizou.</li>
+    <li>Os códigos de acesso que a Meta e o Google emitem nessa autorização.</li>
     <li>Fotos, vídeos, legendas, horários e links dos posts dessas contas.</li>
     <li>O total de seguidores dessas contas, uma vez por dia.</li>
     <li>Os números de cada post dessas contas, como visualizações, curtidas, comentários, salvamentos, envios e tempo médio assistido. São totais, sem mostrar quem viu ou interagiu.</li>
   </ul>
   <p>O aplicativo não sabe quem são os seguidores e não coleta dados deles, de quem comenta nem de quem envia mensagens.</p>
 
+  <h3 id="youtube">YouTube</h3>
+  <p>O aplicativo usa os Serviços de API do YouTube, só nos canais do próprio dono e com a autorização dele em cada canal. São duas permissões:</p>
+  <ul>
+    <li><b>Ler o canal:</b> nome e número do canal e a lista de vídeos, inclusive os privados e os programados, com título, descrição, datas, situação, nome e tamanho do arquivo. Serve para conferir se o canal é o certo, se o envio chegou bem e para não enviar o mesmo vídeo duas vezes. A lista é lida na hora e não fica guardada.</li>
+    <li><b>Enviar vídeos:</b> o vídeo, o título, a descrição, a data e a hora de publicação e as marcações de conteúdo de IA, público infantil e promoção paga.</li>
+  </ul>
+  <p>O aplicativo não apaga vídeos, não muda as configurações do canal e não lê comentários nem dados de quem assiste.</p>
+  <p>No computador do dono ficam o código de acesso, cifrado, e o registro de cada envio, com o número e a situação do vídeo. Esse número e essa situação são conferidos de novo com o YouTube, ou apagados, em até 30 dias. O link do vídeo aparece também no painel de uso próprio do dono.</p>
+  <p>O uso das informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de uso limitado. Veja também a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+
   <h3>Para quê</h3>
   <p>Conferir se a conta é a certa, programar e publicar os posts, evitar que o mesmo post saia duas vezes e acompanhar o crescimento das contas.</p>
 
   <h3>Onde ficam</h3>
-  <p>No computador do dono, com os códigos de acesso cifrados. Para publicar na hora marcada, o código de acesso e os dados do post programado podem ficar também na conta Google do dono. Fotos e vídeos podem ficar em um endereço temporário, só enquanto a Meta os recebe. O total de seguidores e os números dos posts aparecem também no painel de uso próprio do dono, hospedado no Google.</p>
+  <p>No computador do dono, com os códigos de acesso cifrados. Para publicar na hora marcada no Facebook, no Instagram e no Threads, o código de acesso da Meta e os dados do post programado podem ficar também na conta Google do dono. O código de acesso do YouTube fica só no computador. Fotos e vídeos podem ficar em um endereço temporário, só enquanto a Meta os recebe. O total de seguidores e os números dos posts aparecem também no painel de uso próprio do dono, hospedado no Google.</p>
 
   <h3>Com quem são compartilhados</h3>
-  <p>Com a Meta, que publica os posts. Google e Cloudflare podem ser usados apenas para o funcionamento descrito acima. Nenhum dado é vendido nem usado para anúncios.</p>
+  <p>Com a Meta e com o YouTube, que publicam os posts, cada um só com os seus. Google e Cloudflare podem ser usados apenas para o funcionamento descrito acima. Nenhum dado é vendido nem usado para anúncios.</p>
 
   <h3>Por quanto tempo</h3>
-  <p>Os códigos de acesso ficam guardados até serem trocados ou removidos. O registro dos posts, o total de seguidores e os números dos posts ficam guardados enquanto o aplicativo estiver em uso, ou até um pedido de exclusão.</p>
+  <p>Os códigos de acesso ficam guardados até serem trocados ou removidos. O registro dos posts, o total de seguidores e os números dos posts ficam guardados enquanto o aplicativo estiver em uso, ou até um pedido de exclusão. Para os dados do YouTube vale o prazo da parte sobre o YouTube.</p>
 </section>
 
 <section id="exclusao">
@@ -73,18 +84,20 @@ a { color: var(--link); text-underline-offset: .2em; }
   <p>Quem já autorizou o aplicativo pode retirar o acesso e pedir que os dados sejam apagados:</p>
   <ol>
     <li>Nas configurações do Facebook, do Instagram ou do Threads, procure por “Apps e sites” ou “Integrações comerciais”. Escolha <b>Publicador Tadeu</b> e remova. O aplicativo perde o acesso à conta.</li>
+    <li>No YouTube, abra as <a href="https://security.google.com/settings/security/permissions">permissões da Conta do Google</a>, escolha <b>Publicador Tadeu</b> e remova. O aplicativo perde o acesso ao canal.</li>
     <li>Envie uma mensagem para <a href="https://www.instagram.com/tadeufagundes.gestao/">@tadeufagundes.gestao</a> no Instagram com o texto “Excluir dados do Publicador” e o @ da conta.</li>
   </ol>
-  <p>Os códigos de acesso, o cadastro da conta, o registro dos posts, o total de seguidores e os números dos posts são apagados em até 15 dias. A confirmação chega na mesma conversa.</p>
-  <p>O que já foi publicado continua na rede social. Para apagar um post, use a própria rede.</p>
+  <p>Os códigos de acesso, o cadastro da conta, o registro dos posts, o total de seguidores e os números dos posts são apagados em até 15 dias. Os dados do YouTube são apagados em até 7 dias. A confirmação chega na mesma conversa.</p>
+  <p>Isso apaga o que o aplicativo guarda. O que já foi publicado e os dados que cada rede tem continuam lá. Para apagar um post ou um vídeo, use a própria rede.</p>
 </section>
 
 <section id="termos">
   <h2>Termos de uso</h2>
   <ul>
     <li>O aplicativo é de uso exclusivo do dono, nas contas dele. Não é vendido nem oferecido a outras pessoas.</li>
-    <li>O dono é responsável pelo que publica e segue as regras do Facebook, do Instagram e do Threads.</li>
-    <li>O aplicativo é independente. Não pertence à Meta nem tem o apoio dela.</li>
+    <li>O dono é responsável pelo que publica e segue as regras do Facebook, do Instagram, do Threads e do YouTube.</li>
+    <li>Ao usar o aplicativo com o YouTube, o usuário concorda em cumprir os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>.</li>
+    <li>O aplicativo é independente. Não pertence à Meta, ao Google nem ao YouTube, e não tem o apoio deles.</li>
     <li>Se algo mudar nesta página, a data no topo também muda.</li>
   </ul>
   <p>Dúvidas: <a href="https://www.instagram.com/tadeufagundes.gestao/">@tadeufagundes.gestao</a> no Instagram.</p>
